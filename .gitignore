@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# NIEMALS Tunnel-Konfigurationen oder Schlüssel einchecken
+*.conf
+*.key
+*.pem
+id_ed25519*
+id_rsa*
+.env
+
+# System
+.DS_Store
+Thumbs.db
